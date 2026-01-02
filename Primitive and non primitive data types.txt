@@ -1,0 +1,40 @@
+public class Main{
+    public static void main(String []args){
+        Boolean a= true;
+        Boolean b= false;
+        System.out.println("a="+a);
+        System.out.println("b="+b);
+        byte c=127;
+        byte d=20;
+        System.out.println("c="+c);
+        System.out.println("d="+d);
+        short e=-32768;
+        short f=32767;
+        System.out.println("e="+e);
+        System.out.println("f="+f);
+        int g=2147483647;
+        System.out.println("G="+g);
+        long num = 15000000000L;  
+        System.out.println("num="+num);
+        float ff=20.78f;
+        System.out.println("ff="+ff);
+        double dd=7789.5678943d;
+        System.out.println("dd="+dd);
+        char cc='H';
+        System.out.println("Character="+cc);
+        int[] arr = { 1, 2, 3, 4, 5 };  
+        for(int i=0;i<5;i++){
+            System.out.println(arr[i]);
+        }
+        String str=new String("Varun");
+        System.out.println(str);
+        enum Grade{
+            First,
+            Second,
+            Third;
+        }
+        
+        System.out.println(First);
+    }
+}
+
