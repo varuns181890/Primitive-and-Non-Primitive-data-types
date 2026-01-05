@@ -1,0 +1,46 @@
+public class Main{
+    public static void main(String args[]){
+        int x=10,y=5;
+        int add=x+y;
+        int sub=x-y;
+        int mult=x*y;
+        int div=x/y;
+        System.out.println("Add: "+add);
+        System.out.println("Sub: "+sub);
+        System.out.println("Mult: "+mult);
+        System.out.println("Divi: "+div);
+        if(x<=y){
+            System.out.println("X less than or equal to y");
+        }
+        else{
+            System.out.println("X is greater than y");
+            x++;
+            System.out.println("Auto incremented value of x is "+x);
+        }
+        //Unary Operators
+        int preincrement=++x;
+        int postincrement=x++;
+        System.out.println("Pre incremented value of x is "+preincrement);
+        System.out.println("Post incremented value of x is "+postincrement);
+        System.out.println("Not ! of true is : "+(!true));
+        //Assignment operators
+        int d=23;
+        d+=2;
+        System.out.println("d after adding 2 : "+d);
+        d/=5;
+        System.out.println("d after dividing 5 : "+d);
+        //Relational Operators
+        System.out.println(x<y);
+        System.out.println(x>=y);
+        System.out.println(x==y);
+        //Logical Operators
+        System.out.println(x==10 &&  y==5);
+        System.out.println(x==10 || y==5);
+        // Bitwise Operators
+        System.out.println(x|y);
+        System.out.println(x&y);
+        //Ternary operator
+        System.out.println(x<<1);
+        
+    }
+}
